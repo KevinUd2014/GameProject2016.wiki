@@ -1,5 +1,6 @@
-### Welcome to my horror game wikipedia! by Kevin Amilund
+### Welcome to my horror game wikipedia!
 
+**by Kevin Amilund**
 
 Länkar till dom olika momenten:
 
