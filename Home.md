@@ -15,3 +15,5 @@ Länkar till dom olika momenten:
 [Iterationer](https://github.com/KevinUd2014/GameProject2016/wiki/Iterationer)
 
 [Metod](https://github.com/KevinUd2014/GameProject2016/wiki/Metoder)
+
+[Tidslogg](https://github.com/KevinUd2014/GameProject2016/wiki/Tidslogg)
