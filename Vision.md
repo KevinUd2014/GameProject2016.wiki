@@ -15,13 +15,13 @@ Man ska kunna gå runt på en bana/mapp som har olika hinder och fiender, jag ko
 använda mig av 3d modeller som finns att tillgå via Unity’s egna Asset Store då jag inte är så
 bra på att skapa egna 3d modeller.
 
-Den marknad jag ser för projektet är ju för spelare som vill ha en utmaning och som gillar
+Den **marknad** jag ser för projektet är ju för spelare som vill ha en utmaning och som gillar
 liknande spel som “Outlast” och “Amnesia” osv. och om man kollar på t.ex. Steam så finns
 det ju många sådana spel redan, och jag har testat ganska många av dem och inget av dom
 har riktigt det som jag har tänkt mig med mitt projekt. jag vill tillföra en liten blandning av
 “Outlast” och “Five nights at Freddy’s”. Med några tvist moment här och där.
 
-Förarbete och det första jag ska göra under projektet är att kolla igenom dokumentation för
+**Förarbete** och det första jag ska göra under projektet är att kolla igenom dokumentation för
 Unity och även kolla på tutorials på webben då jag måste komma in i det igen och även
 komma tillbaka till C# efter ett litet uppehåll.
 
@@ -45,7 +45,7 @@ komma tillbaka till C# efter ett litet uppehåll.
 
 ### Teknik
 
-Den teknik som jag ska använda mig utav är då Unity som är den spelmotor som jag tänkt
+Den **teknik** som jag ska använda mig utav är då Unity som är den spelmotor som jag tänkt
 jobba med, och jag ska skriva spelet i språket C#, Jag kommer nog också använda mig av
 program så som Photoshop CC och Illustrator CS6. Och jag kommer använda gratis
 material från Unity Asset Store.
