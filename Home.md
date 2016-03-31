@@ -9,4 +9,6 @@ Länkar till dom olika momenten:
 
 [Kvalitetskrav](https://github.com/KevinUd2014/GameProject2016/wiki/Kvalitetskrav)
 
+[Risklista](https://github.com/KevinUd2014/GameProject2016/wiki/Risklista)
+
 Metod
