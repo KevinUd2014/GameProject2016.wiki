@@ -1,7 +1,7 @@
 #### Tidsrapport Iteration 1
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
-|Workshop 1|2 h|1|
+|Workshop 1|2 h|1 h|
 |Visionen färdigskrivs|2 h|2 h|
 |Kravspecifikation färdigskrivs|2 h|2 h|
 |Implementationen påbörjas, Skapa kontroller för karaktären|10 h|0 h|
