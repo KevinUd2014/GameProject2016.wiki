@@ -11,4 +11,6 @@ Länkar till dom olika momenten:
 
 [Risklista](https://github.com/KevinUd2014/GameProject2016/wiki/Risklista)
 
+[Iterationer](https://github.com/KevinUd2014/GameProject2016/wiki/Iterationer)
+
 Metod
