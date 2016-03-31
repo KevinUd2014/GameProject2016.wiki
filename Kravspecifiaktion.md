@@ -29,3 +29,4 @@
 |---|---|---|---|---|  
 |1.1|Planera en bra kombination för kontrollerna av karaktär|R2|inte påbörjad|[T1K2]()| 
 |1.2|Implementera kontroller och se så den passar för det spel jag tänkt|R2|Inte påbörjad|[T2K2]()|
+|1.3|Man ska kunna gå med piltangenter samt röra kameran med musen|R2|Inte påbörjad|[T3K2]()|
