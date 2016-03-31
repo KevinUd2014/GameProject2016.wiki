@@ -1,1 +1,10 @@
-Welcome to the GameProject2016 wiki!
+### Welcome to my horror game wikipedia!
+
+
+Länkar till dom olika momenten:
+
+[Vision](https://github.com/KevinUd2014/GameProject2016/wiki/Vision)
+
+Kravspecifikation
+
+Metod
