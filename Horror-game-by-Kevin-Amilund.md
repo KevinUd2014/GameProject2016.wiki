@@ -3,7 +3,7 @@
 
 Länkar till dom olika momenten:
 
-Vision
+[Vision](https://github.com/KevinUd2014/GameProject2016/wiki/Vision)
 
 Kravspecifikation
 
