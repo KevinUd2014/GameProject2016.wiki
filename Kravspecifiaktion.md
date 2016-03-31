@@ -15,3 +15,17 @@
 ● Olika scener ska implementeras för att göra det mer spännande.
 
 ● Man ska kunna spara ett spel, stänga av, och nästa gång starta på samma ställe.
+
+## Story K1 
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|1.1|Planera en bra och underhållande story|R1|inte påbörjad|[T1K1]()| 
+|1.2|Implementera storyn och se så den passar för det spel jag tänkt|R1|Inte påbörjad|[T2K1]()|
+
+## Kontroller K2
+
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|1.1|Planera en bra kombination för kontrollerna av karaktär|R2|inte påbörjad|[T1K2]()| 
+|1.2|Implementera kontroller och se så den passar för det spel jag tänkt|R2|Inte påbörjad|[T2K2]()|
