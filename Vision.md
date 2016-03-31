@@ -25,7 +25,8 @@ Förarbete och det första jag ska göra under projektet är att kolla igenom do
 Unity och även kolla på tutorials på webben då jag måste komma in i det igen och även
 komma tillbaka till C# efter ett litet uppehåll.
 
-Baskrav/Egenskaper/feautures
+### Baskrav/Egenskaper/feautures
+
 ● Man ska följa en story som är baserad runt karaktären.
 
 ● Man ska fritt kunna röra sig runt i världen.
