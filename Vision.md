@@ -56,3 +56,7 @@ Jag kommer börja projektet med att reda ut alla dom stora delarna som projektet
 innehålla, och tänka ut en design som jag vill ha, Jag ska analysera lite mer vad ett skräck
 spel innefattar mer i detalj. Jag kommer dokumentera tidslog, uppdateringar varje vecka och
 mycket mer.
+
+### Tid
+
+Kursen är på 15 högskolepoäng och är uppdelad i två moment ett teoretiskt och ett praktiskt detta repositorie innefattar den praktiska biten av projektet och jag ska lägga ungefär 180 timmar på respektive moment.
