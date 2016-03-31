@@ -7,4 +7,6 @@ Länkar till dom olika momenten:
 
 [Kravspecifikation](https://github.com/KevinUd2014/GameProject2016/wiki/Kravspecifiaktion)
 
+[Kvalitetskrav](https://github.com/KevinUd2014/GameProject2016/wiki/Kvalitetskrav)
+
 Metod
