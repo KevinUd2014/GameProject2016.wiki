@@ -9,3 +9,5 @@
 |Iterationsplan nästa iteration|1 h|1 h|
 |Läsa på om Unity|2 h|1 h|
 |Tid totalt i denna iteration|24 h||
+
+Kommentar: Jag hade planerat många timmar till att koda en bit till projektet, men hade då glömt att git aldrig vill fungera i början av ett projekt så nu i mitten av veckan så kom jag på att jag skulle planerat lite mer tid till att sätta upp min git miljö!
