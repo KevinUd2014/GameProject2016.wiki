@@ -12,6 +12,8 @@
 
 Kommentar: Jag hade planerat många timmar till att koda en bit till projektet, men hade då glömt att git aldrig vill fungera i början av ett projekt så nu i mitten av veckan så kom jag på att jag skulle planerat lite mer tid till att sätta upp min git miljö!
 
+Insåg att Workshopen ingår i den teoretiska delen av projektet och kommer inte vara med i följande planeringar och iterationer.
+
 #### PLanering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
