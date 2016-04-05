@@ -19,4 +19,4 @@ Kommentar: Jag hade planerat många timmar till att koda en bit till projektet, 
 |Fiende ska implementeras och kunna skada karaktären|3 h||
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|3 h||
 |Iterationsplan nästa iteration|1 h|1 h|
-|Tid totalt i denna iteration|24 h||
+|Tid totalt i denna iteration|17 h||
