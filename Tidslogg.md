@@ -21,3 +21,7 @@
 * Jobbat med att få karaktären till att hoppa: 1 timme.
 
 **Totalt: 5 timmar**
+
+**2016-04-04** | Idag jobbade jag med att få en ficklampa att fungera och även med att man ska kunna stänga av ficklampan med en knapp i mitt testfall "F" knappen men detta kan komma att ändras i framtiden. Jobbade även med att få i ordning på min github men utan några positiva resultat.
+
+**Totalt: 4 timmar**
