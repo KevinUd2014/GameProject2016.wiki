@@ -25,3 +25,7 @@
 **2016-04-04** | Idag jobbade jag med att få en ficklampa att fungera och även med att man ska kunna stänga av ficklampan med en knapp i mitt testfall "F" knappen men detta kan komma att ändras i framtiden. Jobbade även med att få i ordning på min github men utan några positiva resultat.
 
 **Totalt: 4 timmar**
+
+**2016-05-15** | Idag jobbade jag med att fixa lite på styrningen av karaktären och har även jobbat med Blender för att skapa ett hus eller en källare med andra ord som karaktären ska befinna sig i!
+
+**Totalt: 5 timmar**
