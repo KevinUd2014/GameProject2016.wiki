@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 4 
+#### Rapport Iteration 4 
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h|3 h|
@@ -9,7 +9,7 @@
 
 Kommentar: Hittat en bugg i spelet som troligen kommer från okunighet i 3d modelering då 3d modellen verkar vara skapad av mig på fel sätt.
 
-#### Tidsplanering Iteration 5
+#### Planering Iteration 5
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h|0 h|
