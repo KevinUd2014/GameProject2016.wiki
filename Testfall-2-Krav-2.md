@@ -1,0 +1,8 @@
+**Testfall 2** 
+
+
+|#|Testfall|Kommentar|Grad|
+|---|---|---|---|
+|1|Planera en bra kombination för kontrollerna av karaktär|Man kan som spelare använda sig utav kombinationen "WASD" för att förflytta sig i världen|Godkänt|
+|2|Implementera kontroller och se så den passar för det spel jag tänkt|Förväntat resultat av kontrollen|Godkänt|
+|3|Man ska kunna gå med piltangenter samt röra kameran med musen|Båda kontrollerna fungerar både musen och tangentbordet|Godkänt|
