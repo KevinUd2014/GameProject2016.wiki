@@ -1,4 +1,6 @@
 **Testfall 1** 
+
+
 |#|Testfall|Kommentar|Grad|
 |---|---|---|---|
 |1|Planera en bra och underhållande story|Det finns olika "lappar" utplacerade i spelvärlden som innehåller information om storyn och ger spelet mer liv|Godkänt|
