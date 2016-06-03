@@ -8,8 +8,7 @@ digitala tjänster.
 Jag är inte helt säker på vad jag vill göra för spel men det ska vara i 3d antingen i ett “First
 person” perspektiv eller ett “Third person” perspektiv. Men det är en sådan liten del att
 bestämma och jag har nog redan bestämt mig egentligen för att skapa spelet i ett “First
-person” perspektiv men att man även med någon knapp eller liknande byta till “Third person”
-perspektiv.
+person” perspektiv.
 
 Man ska kunna gå runt på en bana/mapp som har olika hinder och fiender, jag kommer
 använda mig av 3d modeller som finns att tillgå via Unity’s egna Asset Store då jag inte är så
