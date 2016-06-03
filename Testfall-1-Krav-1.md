@@ -1,5 +1,5 @@
 **Testfall 1** 
 |#|Testfall|Kommentar|Grad|
-|---|---|
+|---|---|---|---|
 |1|Planera en bra och underhållande story|Det finns olika "lappar" utplacerade i spelvärlden som innehåller information om storyn och ger spelet mer liv|Godkänt|
 |2|Implementera storyn och se så den passar för det spel jag tänkt|Det finns en mening med spelet och det känns som att det finns en historia|Godkänt|
