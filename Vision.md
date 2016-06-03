@@ -26,7 +26,7 @@ komma tillbaka till C# efter ett litet uppehåll.
 
 ### Baskrav/Egenskaper/feautures
 
-● Man ska följa en story som är baserad runt karaktären.
+● <strike>Man ska följa en story som är baserad runt karaktären.
 
 ● Man ska fritt kunna röra sig runt i världen.
 
