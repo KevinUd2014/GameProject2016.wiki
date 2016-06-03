@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 2
+#### Rapport Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h|1 h|
@@ -9,7 +9,7 @@
 
 Kommentar: Denna vecka har varit fullt upp med den teoretiska delen av projektet och det har tagit en massa tid! Nästa vecka kommer bli mer praktisk! Därför ser nästa iteration likadan ut som denna veckans.
 
-#### planering Iteration 3
+#### Planering Iteration 3
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h||
