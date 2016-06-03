@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 1
+#### Rapport Iteration 1
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Workshop 1|2 h|1 h|
@@ -14,7 +14,7 @@ Kommentar: Jag hade planerat många timmar till att koda en bit till projektet, 
 
 Insåg att Workshopen ingår i den teoretiska delen av projektet och kommer inte vara med i följande planeringar och iterationer.
 
-#### PLanering Iteration 2
+#### Planering Iteration 2
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h||
