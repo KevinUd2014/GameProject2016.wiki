@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 6
+#### Rapport Iteration 6
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av världen.|3 h|3 h|
@@ -8,7 +8,7 @@
 |Iterationsplan nästa iteration|1 h|1 h|
 |Tid totalt i denna iteration|13 h|10 h|
 
-#### Tidsplanering Iteration 7
+#### Planering Iteration 7
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av världen.|3 h|0 h|
