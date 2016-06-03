@@ -1,7 +1,7 @@
 **Saker med störst fokus** är fetstil
 
 #### Rapport Iteration 6
-|Uppgift|
+|Uppgift|Status|
 |---|---|
 |**Fortsatt implementation av världen**|Fortsätter|
 |**Leta efter passande ljud till spelet som ger en bättre inlevelse**|Klar till viss grad|
@@ -11,7 +11,7 @@
 |Kommentar|Blev klar så långt jag ville denna iteration iallafall|
 
 #### Planering Iteration 7
-|Uppgift|
+|Uppgift|Status|
 |---|---|
 |**Fortsatt implementation av världen**||
 |**Leta efter passande ljud till spelet som ger en bättre inlevelse**||
