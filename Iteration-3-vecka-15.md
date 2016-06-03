@@ -1,4 +1,4 @@
-#### Tidsrapport Iteration 3
+#### Rapport Iteration 3
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h|5 h|
@@ -7,7 +7,7 @@
 |Iterationsplan nästa iteration|1 h|1 h|
 |Tid totalt i denna iteration|17 h|8,5 h|
 
-#### Tidsplanering Iteration 4 
+#### Planering Iteration 4 
 |Uppgift|Skattad Tid|Verklig tid|
 |---|---|---|---|
 |Fortsatt implementation av karaktären, och världen.|10 h|0 h|
