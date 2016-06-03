@@ -20,8 +20,8 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Planera en bra och underhållande story|R1|inte påbörjad|[T1K1]()| 
-|1.2|Implementera storyn och se så den passar för det spel jag tänkt|R1|Inte påbörjad|[T2K1]()|
+|1.1|Planera en bra och underhållande story|R1|inte påbörjad|[T1K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)| 
+|1.2|Implementera storyn och se så den passar för det spel jag tänkt|R1|Inte påbörjad|[T2K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)|
 
 ## Kontroller K2
 
