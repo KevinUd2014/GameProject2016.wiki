@@ -1,22 +1,20 @@
 #### Rapport Iteration 0
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|planering inför Workshop 1|1 h|1 h|
-|Visionen påbörjas|2 h|2 h|
-|Kravspecifikation påbörjas|3 h|3 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|4 h|2 h|
-|Iterationsplan|1 h|1 h|
-|Läsa på om Unity|2 h|0 h|
-|Tid totalt i denna iteration|13 h|9|
+|Uppgift|
+|---|---|
+|planering inför Workshop 1|
+|Visionen påbörjas|
+|Kravspecifikation påbörjas|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
+|Iterationsplan|
+|Läsa på om Unity|
 
-#### Planering Iteration 1
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|Workshop 1|2 h||
-|Visionen färdigskrivs|2 h||
-|Kravspecifikation färdigskrivs|2 h||
-|Implementationen påbörjas, Skapa kontroller för karaktären|10 h||
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|4 h||
-|Iterationsplan nästa iteration|1 h||
-|Läsa på om Unity|2 h||
-|Tid totalt i denna iteration|24 h||
+#### Planering Iteration 2
+|Uppgift|
+|---|---|
+|Workshop 1|
+|Visionen färdigskrivs|
+|Kravspecifikation färdigskrivs|
+|Implementationen påbörjas, Skapa kontroller för karaktären|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
+|Iterationsplan nästa iteration|
+|Läsa på om Unity|
