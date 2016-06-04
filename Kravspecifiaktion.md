@@ -56,9 +56,9 @@
 ## Menyer och olika scener K6
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Det finns en startmeny|R6|Klar|[T1K6]()| 
-|1.2|Det finns olika knappar att tillgå i startmenyn|R5|Klar|[T2K6]()|
-|1.3|Spelaren kan ladda senaste sparfilen|R6|Klar|[T3K6]()|
-|1.4|Spelaren kan skapa en ny session|R6|Klar|[T3K6]()|
-|1.5|Spelaren kan kolla kontroller för spelet|R6|Klar|[T3K6]()|
+|1.1|Det finns en startmeny|R6|Klar|[T1K6](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-6-Krav-6)| 
+|1.2|Det finns olika knappar att tillgå i startmenyn|R5|Klar|[T2K6](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-6-Krav-6)|
+|1.3|Spelaren kan ladda senaste sparfilen|R6|Klar|[T3K6](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-6-Krav-6)|
+|1.4|Spelaren kan skapa en ny session|R6|Klar|[T3K6](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-6-Krav-6)|
+|1.5|Spelaren kan kolla kontroller för spelet|R6|Klar|[T3K6](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-6-Krav-6)|
 
