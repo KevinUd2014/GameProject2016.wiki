@@ -14,3 +14,5 @@ Länkar till dom olika momenten:
 
 [Metod](https://github.com/KevinUd2014/GameProject2016/wiki/Metoder)
 
+[Teknisk Dokumentation](https://github.com/KevinUd2014/GameProject2016/wiki/Teknisk-Dokumentation)
+
