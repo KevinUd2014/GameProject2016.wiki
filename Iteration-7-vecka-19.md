@@ -1,6 +1,6 @@
 **Saker med störst fokus** är fetstil
 
-#### Rapport Iteration 6
+#### Rapport Iteration 7
 |Uppgift|
 |---|
 |**Fortsatt implementation av världen.**|
@@ -10,7 +10,7 @@
 |Iterationsplan nästa iteration|
 |Tid totalt i denna iteration|
 
-#### Planering Iteration 7
+#### Planering Iteration 8
 |Uppgift|
 |---|
 |**Fortsatt implementation av världen**|
