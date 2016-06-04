@@ -8,10 +8,10 @@
 |Iterationsplan nästa iteration|Klar för denna iteration|
 
 #### Planering Iteration 7
-|Uppgift|
+|Uppgift|Status|
 |---|---|
-|**Fortsatt implementation av världen.**|
+|**Fortsatt implementation av världen**|
 |**Leta efter passande ljud till spelet som ger en bättre inlevelse**|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
-|**Applicera ljud på de flesta objekt i spelet**|
+|**Leta efter passande ljud för de flesta objekt i spelet**|
 |Iterationsplan nästa iteration|
