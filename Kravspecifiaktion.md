@@ -41,16 +41,24 @@
 ## Körbar variant av spelet K4
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Byggd variant av spelet går att ladda ner|R4|Klar|[T1K4]()| 
-|1.2|Byggd variant skapar en sparfil med namn "save" där alla sparfiler är sparade *NYTT Krav|R4|Klar|[T2K4]()|
-|1.3|Byggd variant beter sig som den ska och alla "moment" är med|R4|Klar|[T3K4]()|
+|1.1|Byggd variant av spelet går att ladda ner|R4|Klar|[T1K4](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-4-Krav-4)| 
+|1.2|Byggd variant skapar en sparfil med namn "save" där alla sparfiler är sparade *NYTT Krav|R4|Klar|[T2K4](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-4-Krav-4)|
+|1.3|Byggd variant beter sig som den ska och alla "moment" är med|R4|Klar|[T3K4](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-4-Krav-4)|
 
 ## Fienden K5
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Fienden "spawnar" när spelaren går på specifika "Triggers"|R5|Klar|[T1K5]()| 
-|1.2|Fienden går mot spelaren i en vald fart|R5|Klar|[T2K5]()|
-|1.3|Fienden spelar upp fotsteg när han går mot spelaren|R5|Klar|[T3K5]()|
-|1.4|Fienden spelar upp ett "viskande" ljud|R5|Klar|[T3K5]()|
+|1.1|Fienden "spawnar" när spelaren går på specifika "Triggers"|R5|Klar|[T1K5](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-5-Krav-5)| 
+|1.2|Fienden går mot spelaren i en vald fart|R5|Klar|[T2K5](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-5-Krav-5)|
+|1.3|Fienden spelar upp fotsteg när han går mot spelaren|R5|Klar|[T3K5](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-5-Krav-5)|
+|1.4|Fienden spelar upp ett "viskande" ljud|R5|Klar|[T3K5](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-5-Krav-5)|
 
+## Menyer och olika scener K6
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|1.1|Det finns en startmeny|R6|Klar|[T1K6]()| 
+|1.2|Det finns olika knappar att tillgå i startmenyn|R5|Klar|[T2K6]()|
+|1.3|Spelaren kan ladda senaste sparfilen|R6|Klar|[T3K6]()|
+|1.4|Spelaren kan skapa en ny session|R6|Klar|[T3K6]()|
+|1.5|Spelaren kan kolla kontroller för spelet|R6|Klar|[T3K6]()|
 
