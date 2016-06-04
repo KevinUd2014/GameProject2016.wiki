@@ -20,20 +20,20 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Planera en bra och underhållande story|R1|inte påbörjad|[T1K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)| 
-|1.2|Implementera storyn och se så den passar för det spel jag tänkt|R1|Inte påbörjad|[T2K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)|
+|1.1|Planera en bra och underhållande story|R1|Klar|[T1K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)| 
+|1.2|Implementera storyn och se så den passar för det spel jag tänkt|R1|Klar|[T2K1](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-1-Krav-1)|
 
 ## Kontroller K2
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Planera en bra kombination för kontrollerna av karaktär|R2|inte påbörjad|[T1K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)| 
-|1.2|Implementera kontroller och se så den passar för det spel jag tänkt|R2|Inte påbörjad|[T2K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)|
-|1.3|Man ska kunna gå med piltangenter samt röra kameran med musen|R2|Inte påbörjad|[T3K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)|
+|1.1|Planera en bra kombination för kontrollerna av karaktär|R2|Klar|[T1K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)| 
+|1.2|Implementera kontroller och se så den passar för det spel jag tänkt|R2|Klar|[T2K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)|
+|1.3|Man ska kunna gå med piltangenter samt röra kameran med musen|R2|Klar|[T3K2](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-2-Krav-2)|
 
 ## Världen K3
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Världen är bra och strukturerad i spelet|R3|inte påbörjad|[T1K3]()| 
-|1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Inte påbörjad|[T2K3]()|
+|1.1|Världen är bra och strukturerad i spelet|R3|Klar|[T1K3]()| 
+|1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Klar|[T2K3]()|
