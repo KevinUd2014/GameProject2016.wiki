@@ -17,6 +17,6 @@ Insåg att Workshopen ingår i den teoretiska delen av projektet och kommer inte
 |Uppgift|
 |---|---|
 |Fortsatt implementation av karaktären, och världen.|
-|Fiende ska implementeras och kunna skada karaktären|
+|Fiende model ska letas upp som passar för spelet|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
 |Iterationsplan nästa iteration|
