@@ -35,5 +35,22 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Världen är bra och strukturerad i spelet|R3|Klar|[T1K3]()| 
-|1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Klar|[T2K3]()|
+|1.1|Världen är bra och strukturerad i spelet|R3|Klar|[T1K3](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-3-Krav-3)| 
+|1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Klar|[T2K3](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-3-Krav-3)|
+
+## Ladda ner körbar variant av spelet K4
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|1.1|Byggd variant av spelet går att ladda ner|R4|Klar|[T1K4]()| 
+|1.2|Byggd variant skapar en sparfil med namn "save" där alla sparfiler är sparade *NYTT Krav|R4|Klar|[T2K4]()|
+|1.3|Byggd variant beter sig som den ska och alla "moment" är med|R4|Klar|[T3K4]()|
+
+## Fienden K5
+|ID|Beskrivning|Risk ID|Status|Testfall|  
+|---|---|---|---|---|  
+|1.1|Fienden "spawnar" när spelaren går på specifika "Triggers"|R5|Klar|[T1K5]()| 
+|1.2|Fienden går mot spelaren i en vald fart|R5|Klar|[T2K5]()|
+|1.3|Fienden spelar upp fotsteg när han går mot spelaren|R5|Klar|[T3K5]()|
+|1.4|Fienden spelar upp ett "viskande" ljud|R5|Klar|[T3K5]()|
+
+
