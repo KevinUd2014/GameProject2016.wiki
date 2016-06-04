@@ -1,6 +1,6 @@
 **Saker med störst fokus** är fetstil
 
-#### Rapport Iteration 6
+#### Rapport Iteration 8
 |Uppgift|Status|
 |---|---|
 |**Fortsatt implementation av världen**|Fortsätter|
@@ -10,7 +10,7 @@
 |Iterationsplan nästa iteration|Klar|
 |Kommentar|Blev klar så långt jag ville denna iteration iallafall|
 
-#### Planering Iteration 7
+#### Planering Iteration 9
 |Uppgift|Status|
 |---|---|
 |**Fortsatt implementation av världen**||
@@ -18,4 +18,3 @@
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)||
 |**Applicera ljud på de flesta objekt i spelet**||
 |Iterationsplan nästa iteration||
-|Tid totalt i denna iteration||
