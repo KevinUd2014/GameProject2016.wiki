@@ -3,7 +3,6 @@
 
 |#|Testfall|Förväntat resultat|Kommentar|Status|Tid|
 |---|---|---|---|---|---|
-|T1|Fienden "spawnar" när spelaren går på specifika "Triggers"|Fienden skapas när spelaren går i speciella "triggers" i spelet|Funkar bra och fienden kommer från toalett rummet i spelet|Godkänt|2016-06-04|
-|T2|Fienden går mot spelaren i en vald fart|Fienden går mot spelaren så att spelaren har chans till undanflykt|Fienden har en konstant fart i spelet|Godkänt|2016-06-04|
-|T3|Fienden spelar upp fotsteg när han går mot spelaren|Fienden har tydliga fotsteg med ljud|Fienden har tydliga fotsteg så att spelaren hör när fienden har "spawnat"|Godkänt|2016-06-04|
-|T4|Fienden spelar upp ett "viskande" ljud|Viskande ljud hörs|Fienden har ett konstant ljud av viskningar|Godkänt|2016-06-04|
+|T1|Byggd variant av spelet går att ladda ner|Spelet laddar ner alla nödvändiga filer|Fungerar och spelet laddades ner|Godkänt|2016-06-04|
+|T2|Byggd variant skapar en sparfil med namn "save" där alla sparfiler är sparade *NYTT Krav|Sparfilen skapas i samma mapp som spelet|Sparfil med namnet "save" skapades|Godkänt|2016-06-04|
+|T3|Byggd variant beter sig som den ska och alla "moment" är med|Allt som ska vara med i spelet finns med|Allt finns med i det nedladdade spelet|Godkänt|2016-06-04|
