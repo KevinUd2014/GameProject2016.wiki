@@ -23,7 +23,7 @@ Skapar en gåliknande rörelse för kameran i spelet.
 ###Character
 Skapar och håller reda på spelarens egenskaper som fart och position med tangentbords input och mus input.
 
-##Door.cs
+###Door.cs
 Fixar så att dörrarna i spelet går att öppna och håller reda på vilka som är öppna och inte.
 
 ###EnemyChase.cs
