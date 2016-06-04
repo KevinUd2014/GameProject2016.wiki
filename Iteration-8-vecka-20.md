@@ -3,7 +3,7 @@
 #### Rapport Iteration 8
 |Uppgift|Status|
 |---|---|
-|**Fortsatt implementation av världen**|Fortsätter|
+|**Fortsatt implementation av världen, placera ut alla nycklar och ledtrådar**|Fortsätter|
 |**Leta efter passande ljud till spelet som ger en bättre inlevelse**|Klar till viss grad|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|Klar|
 |**Applicera ljud på de flesta objekt i spelet**|Klar till viss grad|
