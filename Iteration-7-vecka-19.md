@@ -16,4 +16,5 @@
 |**Leta efter passande ljud till spelet som ger en bättre inlevelse**|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
 |**Applicera ljud på de flesta objekt i spelet**|
+|**Börja skapa en sparfunktion samt en laddfunktion**|Fortsätter|
 |Iterationsplan nästa iteration|
