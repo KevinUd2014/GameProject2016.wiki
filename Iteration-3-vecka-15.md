@@ -1,17 +1,15 @@
 #### Rapport Iteration 3
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|Fortsatt implementation av karaktären, och världen.|10 h|5 h|
-|Fiende ska implementeras och kunna skada karaktären|3 h|0,3 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|3 h|2 h|
-|Iterationsplan nästa iteration|1 h|1 h|
-|Tid totalt i denna iteration|17 h|8,5 h|
+|Uppgift|Skattad Tid|Status|
+|---|---|---|
+|Fortsatt implementation av karaktären, och världen.|Klar med Karaktären|
+|Fiende model ska letas upp som passar för spelet|Letat upp en bra model för fienden|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|Klar|
+|Iterationsplan nästa iteration|Klar|
 
 #### Planering Iteration 4 
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|Fortsatt implementation av karaktären, och världen.|10 h|0 h|
-|Triggers för en bättre skräckupplevelse ska implementeras|3 h|0 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|3 h|0 h|
-|Iterationsplan nästa iteration|1 h|0 h|
-|Tid totalt i denna iteration|17 h|0 h|
+|Uppgift|
+|---|---|
+|Fortsatt implementation av karaktären, och världen.|
+|Triggers för en bättre skräckupplevelse ska implementeras|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
+|Iterationsplan nästa iteration|
