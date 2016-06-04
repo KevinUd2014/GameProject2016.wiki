@@ -2,7 +2,7 @@
 |Uppgift|
 |---|---|
 |Fortsatt implementation av karaktären, och världen.|
-|Fiende ska implementeras och kunna skada karaktären|
+|Fiende model ska letas upp som passar för spelet|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
 |Iterationsplan nästa iteration|
 
@@ -12,6 +12,6 @@ Kommentar: Denna vecka har varit fullt upp med den teoretiska delen av projektet
 |Uppgift|
 |---|---|
 |Fortsatt implementation av karaktären, och världen.|
-|Fiende ska implementeras och kunna skada karaktären|
+|Fiende model ska letas upp som passar för spelet|
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
 |Iterationsplan nästa iteration|
