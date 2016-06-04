@@ -1,6 +1,6 @@
 **Saker med störst fokus** är fetstil
 
-#### Rapport Iteration 7
+#### Rapport Iteration 9
 |Uppgift|Status|
 |---|---|
 |**Fortsatt implementation av världen**|Klar till viss del|
@@ -10,7 +10,7 @@
 |Iterationsplan för nästa iteration|Klar|
 |Kommentar för iterationen||
 
-#### Planering Iteration 8
+#### Planering Iteration 10
 |Uppgift|Status|
 |---|---|
 |**Implementera fiende AI så att fienden följer spelaren**||
