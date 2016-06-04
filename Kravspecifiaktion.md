@@ -38,7 +38,7 @@
 |1.1|Världen är bra och strukturerad i spelet|R3|Klar|[T1K3](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-3-Krav-3)| 
 |1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Klar|[T2K3](https://github.com/KevinUd2014/GameProject2016/wiki/Testfall-3-Krav-3)|
 
-## Ladda ner körbar variant av spelet K4
+## Körbar variant av spelet K4
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
 |1.1|Byggd variant av spelet går att ladda ner|R4|Klar|[T1K4]()| 
