@@ -19,4 +19,3 @@
 |Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
 |**Animera fienden**|
 |**Färdigställa spar- och Laddningsfunktion**|
-|Iterationsplan för nästa iteration|
