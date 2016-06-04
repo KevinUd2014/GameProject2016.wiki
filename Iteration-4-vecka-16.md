@@ -1,20 +1,18 @@
 #### Rapport Iteration 4 
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|Fortsatt implementation av karaktären, och världen.|10 h|3 h|
-|Triggers för en bättre skräckupplevelse ska implementeras|3 h|3 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|3 h|2 h|
-|Iterationsplan nästa iteration|1 h|1 h|
-|Tid totalt i denna iteration|17 h|9 h|
+|Uppgift|Status|
+|---|---|
+|Fortsatt implementation av karaktären, och världen.|Klar med lägenheten med, möblering kvar|
+|Triggers för en bättre skräckupplevelse ska implementeras|Klar delvis|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|klar för denna iteration|
+|Iterationsplan nästa iteration|Klar för denna iteration|
 
 Kommentar: Hittat en bugg i spelet som troligen kommer från okunighet i 3d modelering då 3d modellen verkar vara skapad av mig på fel sätt.
 
 #### Planering Iteration 5
-|Uppgift|Skattad Tid|Verklig tid|
-|---|---|---|---|
-|Fortsatt implementation av karaktären, och världen.|10 h|0 h|
-|Triggers för en bättre skräckupplevelse ska implementeras|3 h|0 h|
-|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|3 h|0 h|
-|Byta ut och bygga ny 3d modell av lägenheten|3 h|0 h|
-|Iterationsplan nästa iteration|1 h|0 h|
-|Tid totalt i denna iteration|17 h|0 h|
+|Uppgift|
+|---|---|
+|Fortsatt implementation av karaktären, och världen.|
+|**Triggers för en bättre skräckupplevelse ska implementeras**|
+|Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)|
+|**Fixa 3d modellen av lägenheten**|
+|Iterationsplan nästa iteration|
