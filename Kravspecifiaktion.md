@@ -35,5 +35,5 @@
 
 |ID|Beskrivning|Risk ID|Status|Testfall|  
 |---|---|---|---|---|  
-|1.1|Planera en bra och strukturerad värld i spelet|R3|inte påbörjad|[T1K3]()| 
+|1.1|Världen är bra och strukturerad i spelet|R3|inte påbörjad|[T1K3]()| 
 |1.2|Skapa olika hinder, fiender och pussel för spelaren|R2|Inte påbörjad|[T2K3]()|
