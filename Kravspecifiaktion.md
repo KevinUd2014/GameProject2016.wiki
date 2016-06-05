@@ -16,6 +16,20 @@
 
 ● Man ska kunna spara ett spel, stänga av, och nästa gång starta på samma ställe.
 
+##Klara krav
+
+|ID|Krav|Status|
+|---|---|---|
+|1|Man ska följa en story som är baserad runt karaktären.|Klar|
+|2|Man ska fritt kunna röra sig runt i världen.|Klar|
+|3|Det ska finnas skräckmoment.|Klar|
+|4|Man ska kunna ladda ner spelet på sin dator och kunna spela det.|Klar|
+|5|Jag ska ta med feedback från utomstående och göra spelet bättre.|Klar|
+|6|En enklare “AI” bör implementeras för fiender.|Klar|
+|7|Olika scener ska implementeras för att göra det mer spännande.|Klar|
+|8|Man ska kunna spara ett spel, stänga av, och nästa gång starta på samma ställe.|Klar|
+
+
 ## Story K1 
 
 |ID|Beskrivning|Status|Testfall|  
