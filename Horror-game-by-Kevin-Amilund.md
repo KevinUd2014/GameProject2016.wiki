@@ -6,7 +6,7 @@ Länkar till dom olika momenten:
 
 [Vision](https://github.com/KevinUd2014/GameProject2016/wiki/Vision)
 
-[Kravspecifikation](https://github.com/KevinUd2014/GameProject2016/wiki/Kravspecifiaktion)
+[Kravspecifikation](https://github.com/KevinUd2014/GameProject2016/wiki/Kravspecifiaktion)(Tester finns som länkar på varje krav)
 
 [Kvalitetskrav](https://github.com/KevinUd2014/GameProject2016/wiki/Kvalitetskrav)
 
