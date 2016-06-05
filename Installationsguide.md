@@ -8,7 +8,7 @@
 
 ##Spela alpha versionen av spelet
 
-* Ladda ner en release i form av en .zip-fil via följande länk (https://github.com/KevinUd2014/NewNewGameProject/releases) .zip-filen heter TriggeredByFear_Data.zip
+* Ladda ner en release i form av en .zip-fil via följande länk (https://github.com/KevinUd2014/NewNewGameProject/releases) .zip-filen heter TriggeredByFear_Data.zip. v0.2 rekommenderas.
 
 * Extrahera filerna på datorn eller kör .exe från .zip-mappen (Observera, att allt kanske inte fungerar om ni inte extraherar filerna från mappen)
 
