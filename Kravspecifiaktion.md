@@ -16,7 +16,7 @@
 
 ● Man ska kunna spara ett spel, stänga av, och nästa gång starta på samma ställe.
 
-##Klara krav
+##krav status
 
 |ID|Krav|Status|
 |---|---|---|
