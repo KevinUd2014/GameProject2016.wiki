@@ -28,17 +28,17 @@ komma tillbaka till C# efter ett litet uppehåll.
 
 ● Man ska följa en story som är baserad runt karaktären.
 
-● <strike>Man ska fritt kunna röra sig runt i världen.
+● Man ska fritt kunna röra sig runt i världen.
 
-● <strike>Det ska finnas skräckmoment.
+● Det ska finnas skräckmoment.
 
-● <strike>Man ska kunna ladda ner spelet på sin dator och kunna spela det.
+● Man ska kunna ladda ner spelet på sin dator och kunna spela det.
 
-● <strike>Jag ska ta med feedback från utomstående och göra spelet bättre.
+● Jag ska ta med feedback från utomstående och göra spelet bättre.
 
-● <strike>En enklare “AI” bör implementeras för fiender.
+● En enklare “AI” bör implementeras för fiender.
 
-● <strike>Olika scener ska implementeras för att göra det mer spännande.
+● Olika scener ska implementeras för att göra det mer spännande.
 
 ● Man ska kunna spara ett spel, stänga av, och nästa gång starta på samma ställe.
 
