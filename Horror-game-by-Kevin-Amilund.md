@@ -16,5 +16,5 @@ Länkar till dom olika momenten:
 
 [Teknisk Dokumentation](https://github.com/KevinUd2014/GameProject2016/wiki/Teknisk-Dokumentation)
 
-[Installations Guide](https://github.com/KevinUd2014/GameProject2016/wiki/Teknisk-Dokumentation)
+[Installations Guide](https://github.com/KevinUd2014/GameProject2016/wiki/Installationsguide)
 
